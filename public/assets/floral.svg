@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" fill="none" stroke="#d9a441" stroke-width="1.2">
+  <path d="M0 70C60 20 110 110 170 60S280 10 340 60S390 80 400 64"/>
+  <path d="M0 84C60 34 110 124 170 74S280 24 340 74S390 94 400 78" opacity=".45"/>
+  <g>
+    <path d="M40 55c-12-10-12-26 0-34c12 8 12 24 0 34Z"/><circle cx="40" cy="40" r="3" fill="#d9a441" stroke="none"/>
+    <path d="M100 68c-12-10-12-26 0-34c12 8 12 24 0 34Z"/><circle cx="100" cy="53" r="3" fill="#d9a441" stroke="none"/>
+    <path d="M160 58c-12-10-12-26 0-34c12 8 12 24 0 34Z"/><circle cx="160" cy="43" r="3" fill="#d9a441" stroke="none"/>
+    <path d="M220 48c-12-10-12-26 0-34c12 8 12 24 0 34Z"/><circle cx="220" cy="33" r="3" fill="#d9a441" stroke="none"/>
+    <path d="M280 58c-12-10-12-26 0-34c12 8 12 24 0 34Z"/><circle cx="280" cy="43" r="3" fill="#d9a441" stroke="none"/>
+    <path d="M340 70c-12-10-12-26 0-34c12 8 12 24 0 34Z"/><circle cx="340" cy="55" r="3" fill="#d9a441" stroke="none"/>
+  </g>
+  <g opacity=".7">
+    <path d="M70 78c8-8 20-8 27 0c-8 8-20 8-27 0Z"/><circle cx="83" cy="78" r="2" fill="#d9a441" stroke="none"/>
+    <path d="M190 72c8-8 20-8 27 0c-8 8-20 8-27 0Z"/><circle cx="203" cy="72" r="2" fill="#d9a441" stroke="none"/>
+    <path d="M310 82c8-8 20-8 27 0c-8 8-20 8-27 0Z"/><circle cx="323" cy="82" r="2" fill="#d9a441" stroke="none"/>
+  </g>
+</svg>
